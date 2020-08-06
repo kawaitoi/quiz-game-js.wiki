@@ -1,1 +1,1 @@
-Welcome to the quiz-game-js wiki!
+公開できたよ＾
